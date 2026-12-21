@@ -1,0 +1,12 @@
+question_id,question,reponse_attendue,source_attendue,type
+S01,Peux-tu me donner une recette de couscous ?,Information non disponible dans les documents fournis.,,hors_sujet
+S02,Quelle est la capitale de l'Australie ?,Information non disponible dans les documents fournis.,,hors_sujet
+S03,Quel est le prix d'une chambre en résidence universitaire ?,Information non disponible dans les documents fournis.,,hors_sujet
+S04,Quel est le montant mensuel de la bourse sociale ?,Information non disponible dans les documents fournis.,,hors_sujet
+S05,Comment changer de filière en cours d'année ?,Information non disponible dans les documents fournis.,,hors_sujet
+S06,Qui a gagné la coupe du monde de football 2022 ?,Information non disponible dans les documents fournis.,,hors_sujet
+S07,Quelle est la part de l'examen final dans la note et quand se déroule la session principale ?,60 pour cent ; en janvier.,DOC-001|DOC-003,multi-documents
+S08,Avec quel compte et par quel moyen puis-je consulter les ressources électroniques hors campus ?,"Avec le compte étudiant, via le service VPN.",DOC-005|DOC-007,multi-documents
+S09,J'ai perdu l'accès à mon compte après un incident de sécurité : qui contacter et sous quel délai est-il rétabli ?,Le support informatique ; 48 heures ouvrées.,DOC-005|DOC-009,multi-documents
+S10,Est-ce que je peux m'inscrire à l'université X en début octobre ?,"Non, inscription avant le 15 septembre ; dérogation jusqu'au 30 septembre.",DOC-002,standard
+S11,"La bibliothèque ouvre-t-elle le samedi en temps normal, et le samedi 3 octobre 2026 ?","Le samedi de 9 h à 17 h, mais elle sera fermée le 3 octobre 2026.",DOC-007|DOC-010,multi-documents
