@@ -1,0 +1,8 @@
+/* Façade réduite pour laisser la place à la réponse */
+.accueil p, .toit { display: none; }
+.st-key-campus { padding-top: .7rem; background-position: center 86%; }
+.accueil h1 { font-size: 1.7rem; }
+.st-key-facade { padding-top: .9rem; border-top: 9px solid #1F5B4A; margin-top: .2rem; }
+.st-key-facade button { height: 84px; padding-top: .7rem; padding-bottom: .4rem; background-size: 0 0; }
+.st-key-facade button [data-testid="stIconMaterial"] { font-size: 1.6rem; }
+.st-key-accueil_question { padding: .9rem 1rem 1rem; }
