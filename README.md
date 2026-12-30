@@ -43,6 +43,8 @@ Les résultats de l'évaluation sont enregistrés dans le dossier `resultats`.
 - `rag/pipeline.py` : pipeline RAG complet
 - `rag/evaluation.py` : évaluation
 - `app.py` et `interface/` : application Streamlit, style et dessin du campus
+- `comparaison_colab.ipynb` : comparaison LLM seul / RAG sur Google Colab
+- `rapport.pdf` : rapport du projet
 - `evaluation/` : 11 questions ajoutées et éléments clés utilisés pour le score
 
 Le seuil de similarité se règle avec `RAG_SEUIL` dans un fichier `.env` (voir `.env.example`). Le seuil de `bge-m3` (0,40) est une valeur de départ, à ajuster avec les scores affichés par `eval`.
